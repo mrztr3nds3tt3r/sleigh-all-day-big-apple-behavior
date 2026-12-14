@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="theme-color" content="#101116"><title>The Style Suite | Sleigh All Day</title><style>
+:root{--ink:#101116;--panel:#191b22;--panel2:#22252e;--silver:#d8dbe2;--white:#f7f7f4;--red:#a51f32;--red2:#6f1424;--muted:#a9abb4;--line:#3a3d47;--gold:#c8b9a0}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--ink);color:var(--white);font-family:Inter,Arial,sans-serif;line-height:1.55}
+a{color:#f0cbd0;text-decoration:none}a:hover{text-decoration:underline}
+button{cursor:pointer;font:inherit}.wrap{max-width:1100px;margin:auto;padding:0 20px}
+.hero{min-height:580px;position:relative;overflow:hidden;display:flex;align-items:end;background:
+radial-gradient(ellipse at 75% 30%,rgba(165,31,50,.28),transparent 34%),
+linear-gradient(180deg,rgba(9,10,14,.05),rgba(9,10,14,.3) 35%,#101116 100%),
+linear-gradient(120deg,#242832,#0e1016 55%,#29232a)}
+.hero:before{content:"";position:absolute;inset:0;background-image:
+linear-gradient(90deg,transparent 0 7%,rgba(220,222,228,.10) 7.2% 7.5%,transparent 7.7% 15%,rgba(220,222,228,.08) 15.2% 15.5%,transparent 15.7%),
+repeating-linear-gradient(90deg,transparent 0 45px,rgba(220,222,228,.08) 46px 48px,transparent 49px 92px);
+clip-path:polygon(0 45%,8% 45%,8% 28%,17% 28%,17% 39%,24% 39%,24% 15%,34% 15%,34% 44%,43% 44%,43% 25%,52% 25%,52% 41%,61% 41%,61% 10%,70% 10%,70% 39%,80% 39%,80% 22%,90% 22%,90% 43%,100% 43%,100% 100%,0 100%);opacity:.8}
+.hero:after{content:"";position:absolute;inset:0;background-image:radial-gradient(2px 2px at 20% 20%,#fff 50%,transparent 60%),radial-gradient(1px 1px at 50% 28%,#fff 50%,transparent 60%),radial-gradient(2px 2px at 80% 18%,#fff 50%,transparent 60%),radial-gradient(1px 1px at 70% 54%,#fff 50%,transparent 60%);background-size:160px 130px;opacity:.65;pointer-events:none}
+.hero-content{position:relative;z-index:1;width:100%;padding:70px 0 55px;text-align:center}
+.kicker{letter-spacing:.32em;text-transform:uppercase;font-size:.72rem;color:var(--silver)}
+h1{font-family:Georgia,serif;font-size:clamp(3.1rem,9vw,7.3rem);line-height:.88;letter-spacing:-.055em;margin:18px 0 10px;text-transform:uppercase;text-shadow:0 8px 35px #000}
+h1 span{display:block;color:var(--silver);font-size:.48em;letter-spacing:.06em;margin-top:18px}
+.hero-meta{color:#d7d7dc;letter-spacing:.2em;font-size:.78rem;margin-top:25px}
+.stamp{display:inline-block;border:1px solid rgba(216,219,226,.55);padding:8px 15px;letter-spacing:.2em;font-size:.65rem;margin-top:25px;color:#eee}
+nav{position:sticky;top:0;z-index:5;background:rgba(16,17,22,.94);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.navinner{display:flex;gap:18px;overflow:auto;padding:13px 0;white-space:nowrap}.navinner a{font-size:.78rem;color:var(--silver);letter-spacing:.08em;text-transform:uppercase}
+section{padding:55px 0;border-bottom:1px solid var(--line)}
+.eyebrow{font-size:.68rem;letter-spacing:.25em;text-transform:uppercase;color:#d88b96}
+h2{font:clamp(2rem,5vw,3.2rem)/1.05 Georgia,serif;margin:8px 0 22px}
+h3{font:1.35rem Georgia,serif;margin:0 0 10px}
+p{color:#d0d1d6}.muted{color:var(--muted)}.small{font-size:.84rem}
+.grid{display:grid;grid-template-columns:repeat(12,1fr);gap:16px}
+.card{background:linear-gradient(145deg,var(--panel2),var(--panel));border:1px solid var(--line);border-radius:16px;padding:20px;box-shadow:0 14px 35px rgba(0,0,0,.18)}
+.span4{grid-column:span 4}.span6{grid-column:span 6}.span8{grid-column:span 8}.span12{grid-column:span 12}
+.pill{display:inline-block;border:1px solid #555966;border-radius:99px;padding:5px 10px;color:#e3e4e8;font-size:.7rem;letter-spacing:.08em;text-transform:uppercase}
+.red{color:#ffb8c0}.line{height:1px;background:var(--line);margin:16px 0}
+.stat{font:2rem Georgia,serif;color:var(--white)}.statlabel{font-size:.7rem;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.btn{display:inline-block;border:1px solid #8d5260;background:linear-gradient(135deg,#7f1b2d,#3b1720);color:#fff;border-radius:999px;padding:10px 16px;font-size:.8rem;letter-spacing:.06em;margin:5px 6px 5px 0}
+.btn.secondary{background:transparent;border-color:#626672;color:#e4e5e9}
+.timeline{display:grid;grid-template-columns:90px 1fr;gap:15px;padding:17px 0;border-bottom:1px solid var(--line)}
+.time{font-size:.8rem;color:#efadb6;font-weight:700}.event-title{font-weight:700}.event-detail{color:#c4c6ce;font-size:.9rem;margin-top:4px}
+.route{border-left:2px solid var(--red);padding:4px 0 4px 14px;margin:12px 0;color:#dedfe4}
+.route strong{color:#fff}.route small{display:block;color:var(--muted);margin-top:3px}
+.checklist label{display:flex;align-items:flex-start;gap:10px;padding:9px 0;border-bottom:1px solid #343741;color:#ddd}
+.checklist input{accent-color:var(--red);margin-top:5px;transform:scale(1.1)}
+.checklist input:checked+span{text-decoration:line-through;color:#888}
+.editable[contenteditable="true"]{outline:1px dashed #b35c6a;outline-offset:4px;border-radius:4px}
+.editbar{display:flex;gap:8px;flex-wrap:wrap;margin:15px 0}
+input[type="number"],input[type="text"]{background:#101116;border:1px solid #555966;color:#fff;padding:9px;border-radius:8px;max-width:160px}
+.budgetrow{display:flex;justify-content:space-between;gap:10px;padding:10px 0;border-bottom:1px solid var(--line);font-size:.9rem}
+.note{border-left:3px solid var(--red);padding:12px 15px;background:#21181d;border-radius:0 10px 10px 0;color:#e5dce0}
+footer{padding:40px 0 60px;text-align:center;color:#8f929d;font-size:.78rem;letter-spacing:.08em}
+@media(max-width:720px){.span4,.span6,.span8{grid-column:span 12}.hero{min-height:510px}.timeline{grid-template-columns:72px 1fr}.wrap{padding:0 16px}}
+@media print{nav,.btn,.editbar{display:none!important}body{background:#fff;color:#111}.card{break-inside:avoid;background:#fff;color:#111;border:1px solid #bbb;box-shadow:none}p,.event-detail,.muted{color:#333}.hero{min-height:250px;background:#222!important}.hero h1{font-size:48px}section{padding:24px 0}}
+
+/* Interactive expansion */
+.feature-grid{display:grid;grid-template-columns:repeat(12,1fr);gap:16px}
+.feature-card{grid-column:span 6;background:linear-gradient(145deg,#22252e,#171920);border:1px solid #41444e;border-radius:16px;padding:20px}
+.feature-card.full{grid-column:span 12}
+.feature-card.third{grid-column:span 4}
+.feature-card h3{margin-bottom:8px}
+.actionrow{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+.field{display:grid;gap:5px;margin:10px 0}
+.field label{font-size:.78rem;color:#c9cbd2}
+.field input,.field textarea,.field select{width:100%;max-width:none;background:#101116;border:1px solid #555966;color:#fff;padding:10px;border-radius:8px;font:inherit}
+.field textarea{min-height:75px;resize:vertical}
+.stamp-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:16px}
+.stamp{border:1px dashed #747985;border-radius:12px;padding:15px 8px;text-align:center;background:#14161c;min-height:110px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:7px}
+.stamp.unlocked{border:1px solid #b34c5d;background:linear-gradient(145deg,#3a1c25,#171920);box-shadow:inset 0 0 18px #a51f3222}
+.stamp .seal{width:38px;height:38px;border:1px solid #aeb2bc;border-radius:50%;display:grid;place-items:center;color:#e6e7eb}
+.stamp.unlocked .seal{border-color:#e4a0aa;color:#ffdce1}
+.stamp small{font-size:.68rem;color:#bfc1c9}
+.progress{height:8px;background:#343741;border-radius:99px;overflow:hidden;margin:12px 0}
+.progress>span{display:block;height:100%;width:0;background:linear-gradient(90deg,#7d182b,#e1cbd0);transition:width .2s}
+.gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:10px;margin-top:14px}
+.gallery figure{margin:0;background:#101116;border:1px solid #3a3d47;border-radius:10px;overflow:hidden}
+.gallery img{width:100%;height:130px;object-fit:cover;display:block}
+.gallery figcaption{font-size:.72rem;padding:7px;color:#d5d6dc}
+.maplinks{display:flex;flex-wrap:wrap;gap:8px}
+.maplinks a{border:1px solid #555966;border-radius:999px;padding:8px 12px;font-size:.78rem}
+@media(max-width:720px){.feature-card,.feature-card.third{grid-column:span 12}.stamp-grid{grid-template-columns:repeat(2,1fr)}}
+
+.hero{min-height:760px;align-items:center;background:radial-gradient(ellipse at 50% 25%,#be1b3542,transparent 38%),radial-gradient(ellipse at 15% 65%,#ced7e81f,transparent 30%),linear-gradient(180deg,#07080c1f,#07080c57 42%,#101116),linear-gradient(130deg,#252832,#0c0d13 48%,#24131a)}.hero-content{padding:52px 0 65px}.hero-countdown{width:min(540px,100%);margin:28px auto 24px;padding:18px 22px;border:1px solid #e8ebf366;background:linear-gradient(135deg,#ffffff1a,#16161e7a);backdrop-filter:blur(12px);box-shadow:0 12px 55px #0008}.countdown-label{font-size:.65rem;letter-spacing:.34em;color:#e8c5cb}.countdown-number{font:clamp(2.5rem,8vw,4.8rem)/1 Georgia,serif;color:#fff;text-shadow:0 0 24px #d5d9e7aa;margin:9px 0}.countdown-caption{font-size:.61rem;letter-spacing:.19em;color:#c7c9d2}.hero h1{margin:24px 0 12px;font-size:clamp(3.3rem,10vw,8rem)}.hero-mini-counts{display:flex;justify-content:center;gap:38px;margin:20px auto}.hero-mini-counts div{display:grid;gap:3px}.hero-mini-counts strong{font:1.35rem Georgia,serif;color:#f4e8eb}.hero-mini-counts small{font-size:.57rem;letter-spacing:.16em;color:#bfc1ca}.hero-actions{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin-top:26px}.hero-cta{display:inline-flex;gap:18px;padding:13px 20px;border:1px solid #d9cbd0;background:linear-gradient(120deg,#a51f32,#48131f);color:white;font-size:.68rem;letter-spacing:.18em;text-decoration:none}.hero-cta.ghost{background:#11131bbd;border-color:#737987}.hero-seal{display:inline-block;margin-top:22px;border:1px solid #b9bdc8;padding:7px 14px;font-size:.6rem;letter-spacing:.24em;color:#e4e5e9}body.midnight .hero{background:radial-gradient(ellipse at 50% 35%,#d214526b,transparent 42%),linear-gradient(180deg,#08070b,#190912 68%,#101116)}body.midnight .hero-countdown{border-color:#ef7186;box-shadow:0 0 40px #a51f3255}.snowfall{position:fixed;inset:0;z-index:8;pointer-events:none;overflow:hidden}.snowflake{position:absolute;top:-12vh;color:#fff;opacity:.8;text-shadow:0 0 8px #fff;animation:snowFall linear infinite;will-change:transform}@keyframes snowFall{0%{transform:translate3d(0,-12vh,0) rotate(0)}100%{transform:translate3d(var(--drift),112vh,0) rotate(360deg)}}body.midnight .snowflake{color:#f5cbd2;text-shadow:0 0 12px #e33b59}section{padding:64px 0}.card,.feature-card{border-radius:3px 18px 3px 18px;background:linear-gradient(145deg,#282a34eb,#12131af5);border-color:#555966;box-shadow:0 18px 50px #0004}.timeline{padding:20px 0}.time{letter-spacing:.08em}nav{border-color:#454955}.navinner a{font-size:.68rem;letter-spacing:.14em}.pill{border-color:#8b5963;color:#f1d9de}@media(max-width:720px){.hero{min-height:690px}.hero-content{padding:42px 0}.hero-countdown{margin:22px auto}.hero h1{font-size:clamp(3rem,15vw,5.2rem)}.hero-mini-counts{gap:22px}.hero-cta{padding:12px 14px;font-size:.6rem}}@media(prefers-reduced-motion:reduce){.snowflake{animation:none!important}}
+
+.page-top{padding:30px 0 22px;background:linear-gradient(135deg,#252832,#101116 60%,#24131a);border-bottom:1px solid var(--line)}
+.page-top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.page-top h1{font-size:clamp(1.9rem,6vw,3.3rem);margin:8px 0;line-height:1}
+.page-top p{margin:0;color:#c8cbd3;font-size:.85rem}
+.backlink{display:inline-block;border:1px solid #8d5260;border-radius:99px;padding:9px 14px;color:#fff;font-size:.75rem;letter-spacing:.08em}
+.dashboard-grid{display:grid;grid-template-columns:repeat(12,1fr);gap:16px;margin:30px 0 60px}
+.dash-card{grid-column:span 4;min-height:190px;display:flex;flex-direction:column;justify-content:space-between;text-decoration:none!important;background:linear-gradient(145deg,#282a34eb,#12131af5);border:1px solid #555966;border-radius:3px 18px 3px 18px;padding:20px;box-shadow:0 18px 50px #0004;transition:transform .2s,border-color .2s}
+.dash-card:hover{transform:translateY(-4px);border-color:#c27a86}
+.dash-icon{font-size:1.8rem}.dash-card h3{margin:12px 0 5px}.dash-card p{font-size:.83rem;margin:0;color:#bfc1ca}.dash-open{font-size:.68rem;letter-spacing:.16em;text-transform:uppercase;color:#f0b9c2;margin-top:18px}
+@media(max-width:720px){.dash-card{grid-column:span 12;min-height:155px}}
+</style></head><body>
+<header class="page-top"><div class="wrap"><div><div class="kicker">Sleigh All Day · Big Apple Behavior</div><h1>The Style Suite</h1><p>New York City · December 18–20, 2026</p></div><a class="backlink" href="index.html">← BACK TO THE MAIN PAGE</a></div></header>
+<nav><div class="wrap navinner"><a href="index.html">Home</a><a href="weekend.html">Weekend</a><a href="city.html">City map</a><a href="travel.html">Travel file</a><a href="budget.html">Budget</a><a href="style.html">Style + packing</a><a href="photos.html">Photo diary</a><a href="passport.html">Passport</a><a href="extras.html">Extras</a></div></nav>
+<main class="wrap"><section id="outfits">
+  <div class="eyebrow">Looks on lock</div><h2>Outfit planner.</h2>
+  <div class="feature-grid">
+    <div class="feature-card"><h3>Friday · Airport arrival</h3><div class="field"><label for="lookFri">Look idea</label><textarea id="lookFri" placeholder="Travel chic, layers, comfortable shoes..."></textarea></div><div class="field"><label for="lookFriItems">Accessories / notes</label><input id="lookFriItems" type="text" placeholder="Coat, bag, jewelry..."></div></div>
+    <div class="feature-card"><h3>Saturday · Broadway + dinner</h3><div class="field"><label for="lookSat">Look idea</label><textarea id="lookSat" placeholder="The main-character look..."></textarea></div><div class="field"><label for="lookSatItems">Accessories / notes</label><input id="lookSatItems" type="text" placeholder="Shoes, coat, glam..."></div></div>
+    <div class="feature-card"><h3>Sunday · City stroll</h3><div class="field"><label for="lookSun">Look idea</label><textarea id="lookSun" placeholder="Warm, stylish, walking-friendly..."></textarea></div><div class="field"><label for="lookSunItems">Accessories / notes</label><input id="lookSunItems" type="text" placeholder="Boots, scarf, gloves..."></div></div>
+    <div class="feature-card"><h3>Style moodboard</h3><p class="small">Use the photo gallery below to add outfit inspiration images from your device. Keep the silver, black, white and crimson palette in rotation.</p></div>
+  </div>
+</section>
+<section id="checklist">
+  <div class="eyebrow">Don't leave the glam behind</div><h2>Packing & prep checklist.</h2>
+  <div class="grid">
+    <div class="card span6 checklist">
+      <h3>Travel essentials</h3>
+      <label><input type="checkbox"><span>Photo ID for both travelers</span></label>
+      <label><input type="checkbox"><span>Flight and Greyhound confirmations</span></label>
+      <label><input type="checkbox"><span>Broadway tickets</span></label>
+      <label><input type="checkbox"><span>Hotel confirmation</span></label>
+      <label><input type="checkbox"><span>Red Rooster reservation details</span></label>
+      <label><input type="checkbox"><span>Phone chargers + portable battery</span></label>
+      <label><input type="checkbox"><span>Wallet, cards and some cash</span></label>
+    </div>
+    <div class="card span6 checklist">
+      <h3>Winter city style</h3>
+      <label><input type="checkbox"><span>Warm coat / statement outerwear</span></label>
+      <label><input type="checkbox"><span>Comfortable walking shoes or boots</span></label>
+      <label><input type="checkbox"><span>Scarf, gloves and hat</span></label>
+      <label><input type="checkbox"><span>Broadway / dinner outfit</span></label>
+      <label><input type="checkbox"><span>Daytime layers</span></label>
+      <label><input type="checkbox"><span>Small crossbody bag</span></label>
+      <label><input type="checkbox"><span>Any personal essentials</span></label>
+    </div>
+  </div>
+</section></main>
+<footer>SLEIGH ALL DAY · BIG APPLE BEHAVIOR · NYC · DECEMBER 18–20, 2026<br>A personal trip guide · Verify service alerts and travel details before departure.</footer>
+<script>
+let editing=false;
+function toggleEdit(){
+  editing=!editing;
+  document.querySelectorAll('.timeline .event-title,.timeline .event-detail,h2,h3').forEach(el=>{
+    el.contentEditable=editing?'true':'false';
+    el.classList.toggle('editable',editing);
+  });
+}
+const budgetIds=['flight','hotel','broadway','bus','food','shopping'];
+function updateBudget(){
+  const sum=budgetIds.reduce((s,key)=>s+(Number(document.getElementById(key)?.value)||0),0);
+  const total=document.getElementById('total');
+  if(total) total.textContent=sum.toLocaleString('en-US',{style:'currency',currency:'USD'});
+}
+budgetIds.forEach(id=>document.getElementById(id)?.addEventListener('input',updateBudget));
+
+function countdown(target,id){
+  const el=document.getElementById(id); if(!el)return;
+  const diff=target.getTime()-Date.now();
+  if(diff<=0){el.textContent='It’s time!';return;}
+  const days=Math.floor(diff/86400000),hours=Math.floor(diff%86400000/3600000);
+  const mins=Math.floor(diff%3600000/60000);
+  el.textContent=days+'d '+hours+'h '+mins+'m';
+}
+function updateCountdowns(){
+  countdown(new Date(2026,11,18,17,15),'tripCountdown');
+  countdown(new Date(2026,11,19,11,0),'showCountdown');
+  countdown(new Date(2026,11,20,18,45),'returnCountdown');
+}
+updateCountdowns(); setInterval(updateCountdowns,60000);
+
+const stampButtons=[...document.querySelectorAll('[data-stamp]')];
+function getStamps(){try{return JSON.parse(localStorage.getItem('sleighStamps')||'[]')}catch(e){return[]}}
+function saveStamps(list){localStorage.setItem('sleighStamps',JSON.stringify(list));renderStamps()}
+function renderStamps(){
+  const unlocked=getStamps();
+  stampButtons.forEach(btn=>{const on=unlocked.includes(btn.dataset.stamp);btn.classList.toggle('unlocked',on);btn.setAttribute('aria-pressed',String(on));});
+  const count=document.getElementById('stampCount'),progress=document.getElementById('stampProgress');
+  if(count) count.textContent=unlocked.length+' / '+stampButtons.length;
+  if(progress) progress.style.width=(stampButtons.length?unlocked.length/stampButtons.length*100:0)+'%';
+}
+stampButtons.forEach(btn=>btn.addEventListener('click',()=>{
+  const list=getStamps(),name=btn.dataset.stamp;
+  saveStamps(list.includes(name)?list.filter(x=>x!==name):[...list,name]);
+}));
+document.getElementById('resetStamps')?.addEventListener('click',()=>saveStamps([]));
+renderStamps();
+
+const surpriseIdeas=[
+  'Take a glamorous nighttime photo beneath the Rockefeller Center lights.',
+  'Make a hot-chocolate stop and rate the winner of the weekend.',
+  'Find a beautiful holiday storefront and take a full outfit photo.',
+  'Choose one small keepsake for the memory box from a Bryant Park vendor.',
+  'Take a spontaneous cab-free city stroll and discover a new block together.'
+];
+document.getElementById('revealSurprise')?.addEventListener('click',()=>{
+  const result=document.getElementById('surpriseResult');
+  const pick=surpriseIdeas[Math.floor(Math.random()*surpriseIdeas.length)];
+  result.textContent='YOUR BONUS MISSION: '+pick;
+  result.style.display='block';
+});
+
+const DB_NAME='SleighAllDayGallery',STORE='photos';
+function openGalleryDB(){
+  return new Promise((resolve,reject)=>{
+    if(!('indexedDB' in window)){reject(new Error('Gallery storage is not supported in this browser.'));return;}
+    const req=indexedDB.open(DB_NAME,1);
+    req.onupgradeneeded=()=>{const db=req.result;if(!db.objectStoreNames.contains(STORE))db.createObjectStore(STORE,{keyPath:'id',autoIncrement:true});};
+    req.onsuccess=()=>resolve(req.result);req.onerror=()=>reject(req.error);
+  });
+}
+async function galleryRequest(mode,action,value){
+  const db=await openGalleryDB();
+  return new Promise((resolve,reject)=>{
+    const tx=db.transaction(STORE,mode),store=tx.objectStore(STORE);
+    let req;
+    if(action==='all')req=store.getAll();
+    else if(action==='add')req=store.add(value);
+    else if(action==='clear')req=store.clear();
+    req.onsuccess=()=>resolve(req.result);req.onerror=()=>reject(req.error);
+  });
+}
+async function renderGallery(){
+  const grid=document.getElementById('galleryGrid');if(!grid)return;
+  grid.innerHTML='';
+  try{
+    const items=await galleryRequest('readonly','all');
+    items.forEach(item=>{
+      const fig=document.createElement('figure'),img=document.createElement('img'),cap=document.createElement('figcaption');
+      img.src=URL.createObjectURL(item.blob);img.alt=item.caption||'Trip gallery photo';cap.textContent=item.caption||'Big Apple memory';
+      fig.append(img,cap);grid.append(fig);
+    });
+  }catch(e){grid.textContent='Gallery storage is unavailable in this browser.';}
+}
+document.getElementById('addPhotos')?.addEventListener('click',async()=>{
+  const files=[...(document.getElementById('photoFiles').files||[])],caption=document.getElementById('photoCaption').value.trim();
+  if(!files.length){alert('Choose at least one photo first.');return;}
+  try{for(const file of files){if(file.type.startsWith('image/'))await galleryRequest('readwrite','add',{blob:file,caption:caption||file.name});}
+    document.getElementById('photoFiles').value='';await renderGallery();
+  }catch(e){alert('Could not save those photos in this browser.');}
+});
+document.getElementById('clearPhotos')?.addEventListener('click',async()=>{
+  if(confirm('Clear all gallery photos saved on this device?')){await galleryRequest('readwrite','clear');renderGallery();}
+});
+renderGallery();
+
+const persistIds=['flight','hotel','broadway','bus','food','shopping','lookFri','lookFriItems','lookSat','lookSatItems','lookSun','lookSunItems','tripNotes'];
+function restoreFields(){
+  persistIds.forEach(id=>{const el=document.getElementById(id);if(!el)return;const saved=localStorage.getItem('sleigh_'+id);if(saved!==null)el.value=saved;});
+  updateBudget();
+}
+persistIds.forEach(id=>{
+  const el=document.getElementById(id);if(!el)return;
+  el.addEventListener('input',()=>localStorage.setItem('sleigh_'+id,el.value));
+});
+restoreFields();
+document.querySelectorAll('.checklist input[type="checkbox"]').forEach((el,i)=>{
+  const key='sleigh_check_'+i;el.checked=localStorage.getItem(key)==='1';
+  el.addEventListener('change',()=>localStorage.setItem(key,el.checked?'1':'0'));
+});
+(function(){const layer=document.createElement('div');layer.className='snowfall';layer.setAttribute('aria-hidden','true');document.body.appendChild(layer);const glyphs=['❄','✧','❅','·'];for(let i=0;i<42;i++){const f=document.createElement('span');f.className='snowflake';f.textContent=glyphs[i%glyphs.length];f.style.left=Math.random()*100+'%';f.style.fontSize=8+Math.random()*15+'px';f.style.animationDuration=10+Math.random()*17+'s';f.style.animationDelay=-Math.random()*24+'s';f.style.setProperty('--drift',(Math.random()-.5)*170+'px');layer.appendChild(f);}const t=document.getElementById('moodToggle');t?.addEventListener('click',()=>{document.body.classList.toggle('midnight');const on=document.body.classList.contains('midnight');t.innerHTML=on?'CRIMSON AFTER DARK <span>✦</span>':'MIDNIGHT MODE <span>✦</span>';layer.querySelectorAll('.snowflake').forEach(f=>f.style.animationDuration=(on?6:12)+Math.random()*12+'s');});})();
+</script></body></html>
