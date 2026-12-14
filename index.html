@@ -83,20 +83,17 @@ footer{padding:40px 0 60px;text-align:center;color:#8f929d;font-size:.78rem;lett
 .maplinks a{border:1px solid #555966;border-radius:999px;padding:8px 12px;font-size:.78rem}
 @media(max-width:720px){.feature-card,.feature-card.third{grid-column:span 12}.stamp-grid{grid-template-columns:repeat(2,1fr)}}
 
+.hero{min-height:760px;align-items:center;background:radial-gradient(ellipse at 50% 25%,#be1b3542,transparent 38%),radial-gradient(ellipse at 15% 65%,#ced7e81f,transparent 30%),linear-gradient(180deg,#07080c1f,#07080c57 42%,#101116),linear-gradient(130deg,#252832,#0c0d13 48%,#24131a)}.hero-content{padding:52px 0 65px}.hero-countdown{width:min(540px,100%);margin:28px auto 24px;padding:18px 22px;border:1px solid #e8ebf366;background:linear-gradient(135deg,#ffffff1a,#16161e7a);backdrop-filter:blur(12px);box-shadow:0 12px 55px #0008}.countdown-label{font-size:.65rem;letter-spacing:.34em;color:#e8c5cb}.countdown-number{font:clamp(2.5rem,8vw,4.8rem)/1 Georgia,serif;color:#fff;text-shadow:0 0 24px #d5d9e7aa;margin:9px 0}.countdown-caption{font-size:.61rem;letter-spacing:.19em;color:#c7c9d2}.hero h1{margin:24px 0 12px;font-size:clamp(3.3rem,10vw,8rem)}.hero-mini-counts{display:flex;justify-content:center;gap:38px;margin:20px auto}.hero-mini-counts div{display:grid;gap:3px}.hero-mini-counts strong{font:1.35rem Georgia,serif;color:#f4e8eb}.hero-mini-counts small{font-size:.57rem;letter-spacing:.16em;color:#bfc1ca}.hero-actions{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin-top:26px}.hero-cta{display:inline-flex;gap:18px;padding:13px 20px;border:1px solid #d9cbd0;background:linear-gradient(120deg,#a51f32,#48131f);color:white;font-size:.68rem;letter-spacing:.18em;text-decoration:none}.hero-cta.ghost{background:#11131bbd;border-color:#737987}.hero-seal{display:inline-block;margin-top:22px;border:1px solid #b9bdc8;padding:7px 14px;font-size:.6rem;letter-spacing:.24em;color:#e4e5e9}body.midnight .hero{background:radial-gradient(ellipse at 50% 35%,#d214526b,transparent 42%),linear-gradient(180deg,#08070b,#190912 68%,#101116)}body.midnight .hero-countdown{border-color:#ef7186;box-shadow:0 0 40px #a51f3255}.snowfall{position:fixed;inset:0;z-index:8;pointer-events:none;overflow:hidden}.snowflake{position:absolute;top:-12vh;color:#fff;opacity:.8;text-shadow:0 0 8px #fff;animation:snowFall linear infinite;will-change:transform}@keyframes snowFall{0%{transform:translate3d(0,-12vh,0) rotate(0)}100%{transform:translate3d(var(--drift),112vh,0) rotate(360deg)}}body.midnight .snowflake{color:#f5cbd2;text-shadow:0 0 12px #e33b59}section{padding:64px 0}.card,.feature-card{border-radius:3px 18px 3px 18px;background:linear-gradient(145deg,#282a34eb,#12131af5);border-color:#555966;box-shadow:0 18px 50px #0004}.timeline{padding:20px 0}.time{letter-spacing:.08em}nav{border-color:#454955}.navinner a{font-size:.68rem;letter-spacing:.14em}.pill{border-color:#8b5963;color:#f1d9de}@media(max-width:720px){.hero{min-height:690px}.hero-content{padding:42px 0}.hero-countdown{margin:22px auto}.hero h1{font-size:clamp(3rem,15vw,5.2rem)}.hero-mini-counts{gap:22px}.hero-cta{padding:12px 14px;font-size:.6rem}}@media(prefers-reduced-motion:reduce){.snowflake{animation:none!important}}
 </style>
 </head>
 <body>
-<header class="hero">
-  <div class="hero-content wrap">
-    <div class="kicker">New York City · December 18—20, 2026</div>
-    <h1>Sleigh All Day<span>Big Apple Behavior</span></h1>
-    <div class="hero-meta">THE CITY. THE LIGHTS. THE ATTITUDE.</div>
-    <div class="stamp">WINTER TAKEOVER · NYC</div>
-  </div>
-</header>
-<nav><div class="wrap navinner">
-  <a href="#overview">Overview</a><a href="#countdown">Countdown</a><a href="#map">Map + Subway</a><a href="#wallet">Wallet</a><a href="#passport">Passport</a><a href="#gallery">Gallery</a><a href="#friday">Friday</a><a href="#saturday">Saturday</a><a href="#sunday">Sunday</a><a href="#routes">Subway routes</a><a href="#checklist">Checklist</a><a href="#budget">Budget</a><a href="#links">Quick links</a>
-</div></nav>
+<header class="hero"><div class="hero-content wrap">
+<div class="kicker">New York City · December 18—20, 2026</div>
+<div class="hero-countdown"><div class="countdown-label">THE COUNTDOWN TO NYC</div><div class="countdown-number" id="tripCountdown">—</div><div class="countdown-caption">UNTIL WE TOUCH DOWN · FRIDAY, DECEMBER 18</div></div>
+<h1>Sleigh All Day<span>Big Apple Behavior</span></h1><div class="hero-meta">THE CITY. THE LIGHTS. THE ATTITUDE.</div>
+<div class="hero-mini-counts"><div><strong id="showCountdown">—</strong><small>UNTIL BROADWAY</small></div><div><strong id="returnCountdown">—</strong><small>UNTIL THE RIDE HOME</small></div></div>
+<div class="hero-actions"><a class="hero-cta" href="#friday">ENTER THE WEEKEND <span>↘</span></a><button class="hero-cta ghost" id="moodToggle" type="button">MIDNIGHT MODE <span>✦</span></button></div><div class="hero-seal">WINTER TAKEOVER · NYC</div></div></header>
+<nav><div class="wrap navinner"><a href="#friday">The Weekend</a><a href="#map">City Map</a><a href="#wallet">Travel File</a><a href="#passport">Passport</a><a href="#outfits">The Looks</a><a href="#gallery">Photo Diary</a><a href="#sunday">Sunday Edit</a></div></nav>
 <main class="wrap">
 <section id="overview">
   <div class="eyebrow">The weekend file</div><h2>Three days. One city. Big behavior.</h2>
@@ -264,14 +261,7 @@ footer{padding:40px 0 60px;text-align:center;color:#8f929d;font-size:.78rem;lett
 </section>
 
 
-<section id="countdown">
-  <div class="eyebrow">The clock is ticking</div><h2>Countdown to the takeover.</h2>
-  <div class="feature-grid">
-    <div class="feature-card third"><div class="stat" id="tripCountdown">—</div><div class="statlabel">Until wheels up · Dec 18</div></div>
-    <div class="feature-card third"><div class="stat" id="showCountdown">—</div><div class="statlabel">Until Broadway · Dec 19</div></div>
-    <div class="feature-card third"><div class="stat" id="returnCountdown">—</div><div class="statlabel">Until the ride home · Dec 20</div></div>
-  </div>
-</section>
+
 
 <section id="map">
   <div class="eyebrow">Plot your takeover</div><h2>The Big Apple map.</h2>
@@ -578,6 +568,7 @@ document.querySelectorAll('.checklist input[type="checkbox"]').forEach((el,i)=>{
   const key='sleigh_check_'+i;el.checked=localStorage.getItem(key)==='1';
   el.addEventListener('change',()=>localStorage.setItem(key,el.checked?'1':'0'));
 });
+(function(){const layer=document.createElement('div');layer.className='snowfall';layer.setAttribute('aria-hidden','true');document.body.appendChild(layer);const glyphs=['❄','✧','❅','·'];for(let i=0;i<42;i++){const f=document.createElement('span');f.className='snowflake';f.textContent=glyphs[i%glyphs.length];f.style.left=Math.random()*100+'%';f.style.fontSize=8+Math.random()*15+'px';f.style.animationDuration=10+Math.random()*17+'s';f.style.animationDelay=-Math.random()*24+'s';f.style.setProperty('--drift',(Math.random()-.5)*170+'px');layer.appendChild(f);}const t=document.getElementById('moodToggle');t?.addEventListener('click',()=>{document.body.classList.toggle('midnight');const on=document.body.classList.contains('midnight');t.innerHTML=on?'CRIMSON AFTER DARK <span>✦</span>':'MIDNIGHT MODE <span>✦</span>';layer.querySelectorAll('.snowflake').forEach(f=>f.style.animationDuration=(on?6:12)+Math.random()*12+'s');});})();
 </script>
 </body>
 </html>
