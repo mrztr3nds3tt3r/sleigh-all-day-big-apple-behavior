@@ -1,11 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#101116">
-<title>Sleigh All Day — Big Apple Behavior: NYC</title>
-<style>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="theme-color" content="#101116"><title>Sleigh All Day — Big Apple Behavior | Sleigh All Day</title><style>
 :root{--ink:#101116;--panel:#191b22;--panel2:#22252e;--silver:#d8dbe2;--white:#f7f7f4;--red:#a51f32;--red2:#6f1424;--muted:#a9abb4;--line:#3a3d47;--gold:#c8b9a0}
 *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--ink);color:var(--white);font-family:Inter,Arial,sans-serif;line-height:1.55}
 a{color:#f0cbd0;text-decoration:none}a:hover{text-decoration:underline}
@@ -84,370 +78,27 @@ footer{padding:40px 0 60px;text-align:center;color:#8f929d;font-size:.78rem;lett
 @media(max-width:720px){.feature-card,.feature-card.third{grid-column:span 12}.stamp-grid{grid-template-columns:repeat(2,1fr)}}
 
 .hero{min-height:760px;align-items:center;background:radial-gradient(ellipse at 50% 25%,#be1b3542,transparent 38%),radial-gradient(ellipse at 15% 65%,#ced7e81f,transparent 30%),linear-gradient(180deg,#07080c1f,#07080c57 42%,#101116),linear-gradient(130deg,#252832,#0c0d13 48%,#24131a)}.hero-content{padding:52px 0 65px}.hero-countdown{width:min(540px,100%);margin:28px auto 24px;padding:18px 22px;border:1px solid #e8ebf366;background:linear-gradient(135deg,#ffffff1a,#16161e7a);backdrop-filter:blur(12px);box-shadow:0 12px 55px #0008}.countdown-label{font-size:.65rem;letter-spacing:.34em;color:#e8c5cb}.countdown-number{font:clamp(2.5rem,8vw,4.8rem)/1 Georgia,serif;color:#fff;text-shadow:0 0 24px #d5d9e7aa;margin:9px 0}.countdown-caption{font-size:.61rem;letter-spacing:.19em;color:#c7c9d2}.hero h1{margin:24px 0 12px;font-size:clamp(3.3rem,10vw,8rem)}.hero-mini-counts{display:flex;justify-content:center;gap:38px;margin:20px auto}.hero-mini-counts div{display:grid;gap:3px}.hero-mini-counts strong{font:1.35rem Georgia,serif;color:#f4e8eb}.hero-mini-counts small{font-size:.57rem;letter-spacing:.16em;color:#bfc1ca}.hero-actions{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin-top:26px}.hero-cta{display:inline-flex;gap:18px;padding:13px 20px;border:1px solid #d9cbd0;background:linear-gradient(120deg,#a51f32,#48131f);color:white;font-size:.68rem;letter-spacing:.18em;text-decoration:none}.hero-cta.ghost{background:#11131bbd;border-color:#737987}.hero-seal{display:inline-block;margin-top:22px;border:1px solid #b9bdc8;padding:7px 14px;font-size:.6rem;letter-spacing:.24em;color:#e4e5e9}body.midnight .hero{background:radial-gradient(ellipse at 50% 35%,#d214526b,transparent 42%),linear-gradient(180deg,#08070b,#190912 68%,#101116)}body.midnight .hero-countdown{border-color:#ef7186;box-shadow:0 0 40px #a51f3255}.snowfall{position:fixed;inset:0;z-index:8;pointer-events:none;overflow:hidden}.snowflake{position:absolute;top:-12vh;color:#fff;opacity:.8;text-shadow:0 0 8px #fff;animation:snowFall linear infinite;will-change:transform}@keyframes snowFall{0%{transform:translate3d(0,-12vh,0) rotate(0)}100%{transform:translate3d(var(--drift),112vh,0) rotate(360deg)}}body.midnight .snowflake{color:#f5cbd2;text-shadow:0 0 12px #e33b59}section{padding:64px 0}.card,.feature-card{border-radius:3px 18px 3px 18px;background:linear-gradient(145deg,#282a34eb,#12131af5);border-color:#555966;box-shadow:0 18px 50px #0004}.timeline{padding:20px 0}.time{letter-spacing:.08em}nav{border-color:#454955}.navinner a{font-size:.68rem;letter-spacing:.14em}.pill{border-color:#8b5963;color:#f1d9de}@media(max-width:720px){.hero{min-height:690px}.hero-content{padding:42px 0}.hero-countdown{margin:22px auto}.hero h1{font-size:clamp(3rem,15vw,5.2rem)}.hero-mini-counts{gap:22px}.hero-cta{padding:12px 14px;font-size:.6rem}}@media(prefers-reduced-motion:reduce){.snowflake{animation:none!important}}
-</style>
-</head>
-<body>
+
+.page-top{padding:30px 0 22px;background:linear-gradient(135deg,#252832,#101116 60%,#24131a);border-bottom:1px solid var(--line)}
+.page-top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.page-top h1{font-size:clamp(1.9rem,6vw,3.3rem);margin:8px 0;line-height:1}
+.page-top p{margin:0;color:#c8cbd3;font-size:.85rem}
+.backlink{display:inline-block;border:1px solid #8d5260;border-radius:99px;padding:9px 14px;color:#fff;font-size:.75rem;letter-spacing:.08em}
+.dashboard-grid{display:grid;grid-template-columns:repeat(12,1fr);gap:16px;margin:30px 0 60px}
+.dash-card{grid-column:span 4;min-height:190px;display:flex;flex-direction:column;justify-content:space-between;text-decoration:none!important;background:linear-gradient(145deg,#282a34eb,#12131af5);border:1px solid #555966;border-radius:3px 18px 3px 18px;padding:20px;box-shadow:0 18px 50px #0004;transition:transform .2s,border-color .2s}
+.dash-card:hover{transform:translateY(-4px);border-color:#c27a86}
+.dash-icon{font-size:1.8rem}.dash-card h3{margin:12px 0 5px}.dash-card p{font-size:.83rem;margin:0;color:#bfc1ca}.dash-open{font-size:.68rem;letter-spacing:.16em;text-transform:uppercase;color:#f0b9c2;margin-top:18px}
+@media(max-width:720px){.dash-card{grid-column:span 12;min-height:155px}}
+</style></head><body>
 <header class="hero"><div class="hero-content wrap">
 <div class="kicker">New York City · December 18—20, 2026</div>
 <div class="hero-countdown"><div class="countdown-label">THE COUNTDOWN TO NYC</div><div class="countdown-number" id="tripCountdown">—</div><div class="countdown-caption">UNTIL WE TOUCH DOWN · FRIDAY, DECEMBER 18</div></div>
 <h1>Sleigh All Day<span>Big Apple Behavior</span></h1><div class="hero-meta">THE CITY. THE LIGHTS. THE ATTITUDE.</div>
 <div class="hero-mini-counts"><div><strong id="showCountdown">—</strong><small>UNTIL BROADWAY</small></div><div><strong id="returnCountdown">—</strong><small>UNTIL THE RIDE HOME</small></div></div>
 <div class="hero-actions"><a class="hero-cta" href="#friday">ENTER THE WEEKEND <span>↘</span></a><button class="hero-cta ghost" id="moodToggle" type="button">MIDNIGHT MODE <span>✦</span></button></div><div class="hero-seal">WINTER TAKEOVER · NYC</div></div></header>
-<nav><div class="wrap navinner"><a href="#friday">The Weekend</a><a href="#map">City Map</a><a href="#wallet">Travel File</a><a href="#passport">Passport</a><a href="#outfits">The Looks</a><a href="#gallery">Photo Diary</a><a href="#sunday">Sunday Edit</a></div></nav>
-<main class="wrap">
-<section id="overview">
-  <div class="eyebrow">The weekend file</div><h2>Three days. One city. Big behavior.</h2>
-  <div class="grid">
-    <div class="card span4"><div class="stat">12/18</div><div class="statlabel">Friday · Arrival</div><p class="small">DCA → LaGuardia · Hotel check-in in Flushing</p></div>
-    <div class="card span4"><div class="stat">12/19</div><div class="statlabel">Saturday · Main event</div><p class="small">Broadway matinee · Midtown moments · Red Rooster dinner</p></div>
-    <div class="card span4"><div class="stat">12/20</div><div class="statlabel">Sunday · Last call</div><p class="small">Holiday shopping · Fifth Avenue · Times Square · Greyhound home</p></div>
-    <div class="card span6">
-      <span class="pill">Confirmed travel</span><h3 style="margin-top:12px">Outbound flight</h3>
-      <p><strong>Delta 5763 · Friday, Dec. 18</strong><br>Washington Reagan National (DCA) → LaGuardia (LGA)<br>5:15 PM – 6:43 PM · Nonstop · 2 travelers</p>
-      <div class="note small">Suggested airport target: arrive at DCA around 3:15 PM. Your exact leave-home time depends on your starting address and traffic.</div>
-    </div>
-    <div class="card span6">
-      <span class="pill">Hotel base</span><h3 style="margin-top:12px">Hilton Garden Inn Flushing LaGuardia</h3>
-      <p>33-75 Prince Street<br>Flushing, NY 11354</p>
-      <p class="small">Hotel lists a complimentary LGA shuttle, 6 AM–10:30 PM, by calling to book. Confirm pickup instructions directly with the hotel.</p>
-      <a class="btn secondary" href="https://www.hilton.com/en/hotels/lgafsgi-hilton-garden-inn-flushing-laguardia/" target="_blank" rel="noopener">Hotel website ↗</a>
-      <a class="btn secondary" href="https://www.google.com/maps/search/?api=1&query=Hilton+Garden+Inn+Flushing+LaGuardia+33-75+Prince+Street+Flushing+NY" target="_blank" rel="noopener">Hotel map ↗</a>
-    </div>
-  </div>
-</section>
-
-<section id="friday">
-  <div class="eyebrow">Day one · Friday, December 18</div><h2>Touch down in the Big Apple.</h2>
-  <div class="card">
-    <div class="timeline"><div class="time">Before 3:15 PM</div><div><div class="event-title">Leave for DCA</div><div class="event-detail">Build in enough time to reach Reagan National about two hours before the 5:15 PM flight. Add your home departure time once your starting point is set.</div></div></div>
-    <div class="timeline"><div class="time">5:15 PM</div><div><div class="event-title">Delta 5763 departs DCA</div><div class="event-detail">Nonstop flight to LaGuardia.</div></div></div>
-    <div class="timeline"><div class="time">6:43 PM</div><div><div class="event-title">Arrive at LaGuardia</div><div class="event-detail">Collect bags, then call the hotel shuttle desk for pickup instructions if you have not arranged it in advance.</div></div></div>
-    <div class="timeline"><div class="time">Evening</div><div><div class="event-title">Hotel check-in · Flushing</div><div class="event-detail">If the shuttle is unavailable or timing does not work, use a taxi/rideshare. Keep the evening easy: check in, unpack, grab a bite nearby, and rest for Saturday.</div></div></div>
-  </div>
-  <p class="small muted">Airport shuttle is listed by the hotel as complimentary from 6 AM–10:30 PM, call to book. It is not yet confirmed as a reserved pickup.</p>
-</section>
-
-<section id="saturday">
-  <div class="eyebrow">Day two · Saturday, December 19</div><h2>Broadway, bright lights & Harlem.</h2>
-  <div class="grid">
-    <div class="card span8">
-      <span class="pill">The main event · Confirmed</span>
-      <h3 style="margin-top:12px">Now You See Me Live</h3>
-      <p><strong>11:00 AM · Al Hirschfeld Theatre</strong><br>302 West 45th Street, New York, NY</p>
-      <p class="small">Two mezzanine tickets. Aim to arrive around 10:30 AM so there is time for entry and photos.</p>
-      <a class="btn" href="https://www.google.com/maps/search/?api=1&query=Al+Hirschfeld+Theatre+302+West+45th+Street+New+York+NY" target="_blank" rel="noopener">Theatre map ↗</a>
-    </div>
-    <div class="card span4">
-      <span class="pill">Dinner · Confirmed</span>
-      <h3 style="margin-top:12px">Red Rooster Harlem</h3>
-      <p><strong>6:00 PM · Table for 2</strong><br>310 Lenox Avenue, Harlem</p>
-      <p class="small">Reservation confirmed. Keep confirmation details handy in your email.</p>
-      <a class="btn secondary" href="https://www.google.com/maps/search/?api=1&query=Red+Rooster+Harlem+310+Lenox+Avenue+New+York" target="_blank" rel="noopener">Restaurant map ↗</a>
-    </div>
-    <div class="card span12">
-      <div class="timeline"><div class="time">8:45 AM</div><div><div class="event-title">Leave hotel for Flushing–Main Street station</div><div class="event-detail">Walk to the 7 train. Allow a little extra time for the walk and station entry.</div></div></div>
-      <div class="timeline"><div class="time">9:00 AM</div><div><div class="event-title">Take the 7 train toward Manhattan</div><div class="event-detail">Ride directly to Times Sq–42 St. Then walk west to the Al Hirschfeld Theatre. Target theatre arrival: about 10:30 AM.</div></div></div>
-      <div class="timeline"><div class="time">11:00 AM</div><div><div class="event-title">Broadway matinee</div><div class="event-detail">Now You See Me Live. Exact end time depends on the performance runtime.</div></div></div>
-      <div class="timeline"><div class="time">After show</div><div><div class="event-title">Lunch + Midtown photo stops</div><div class="event-detail">Keep lunch flexible near Times Square/the theatre. Then take photos around Rockefeller Center and see the Christmas tree before heading uptown for dinner.</div></div></div>
-      <div class="timeline"><div class="time">5:00 PM</div><div><div class="event-title">Head toward Harlem</div><div class="event-detail">Walk to Times Sq–42 St and take an uptown 2 or 3 train to 125 St. Red Rooster is a short walk from the station.</div></div></div>
-      <div class="timeline"><div class="time">6:00 PM</div><div><div class="event-title">Dinner at Red Rooster Harlem</div><div class="event-detail">Reservation for two. Enjoy the evening without rushing.</div></div></div>
-      <div class="timeline"><div class="time">After dinner</div><div><div class="event-title">Return to Flushing</div><div class="event-detail">Take a downtown 2 or 3 train from 125 St to Times Sq–42 St, transfer to the 7 toward Flushing–Main Street, then walk back to the hotel.</div></div></div>
-    </div>
-  </div>
-  <div class="note small">Service note for Dec. 19–20: planned work has Manhattan-bound 7 trains skip 111 St, 103 St, 90 St and 82 St, but your ride from Flushing–Main Street to Times Sq–42 St remains direct. Flushing-bound 7 trains also skip 52 St and 69 St, which does not affect your return to Flushing–Main Street. Uptown 2/3 trains run local from Times Sq–42 St to 96 St, and 2/3 service is reduced to about every 12 minutes; 125 St remains on the route. Check the <a href="https://www.mta.info/planned-service-changes" target="_blank" rel="noopener">official MTA planned service changes ↗</a> before leaving.</div>
-</section>
-
-<section id="sunday">
-  <div class="eyebrow">Day three · Sunday, December 20</div><h2>Holiday shopping. Final photo ops. Homeward bound.</h2>
-  <p>Sunday is designed around Midtown so you can enjoy the holiday atmosphere and stay close to Port Authority for the evening bus.</p>
-  <div class="card">
-    <div class="timeline"><div class="time">8:00–9:00 AM</div><div><div class="event-title">Breakfast, pack and hotel checkout</div><div class="event-detail">Ask the hotel about holding bags after checkout. If they cannot, use a pre-booked luggage-storage partner near Port Authority.</div></div></div>
-    <div class="timeline"><div class="time">9:30 AM</div><div><div class="event-title">Travel to Midtown + drop luggage</div><div class="event-detail">Take the 7 from Flushing–Main Street to Times Sq–42 St, then walk to your reserved luggage-storage location. One option listed near Port Authority is Bounce at 269 W 39th St; book and verify the exact drop-off details before relying on it.</div></div></div>
-    <div class="timeline"><div class="time">10:00 AM</div><div><div class="event-title">Bryant Park Winter Village</div><div class="event-detail">Holiday shops, gifts, festive snacks and rink-side photos. Sunday shop hours are listed as 10 AM–8 PM.</div></div></div>
-    <div class="timeline"><div class="time">11:30 AM</div><div><div class="event-title">Fifth Avenue holiday windows</div><div class="event-detail">Stroll the decorated storefronts and take your time with the holiday displays.</div></div></div>
-    <div class="timeline"><div class="time">12:15 PM</div><div><div class="event-title">Rockefeller Center Christmas tree</div><div class="event-detail">Photo stop at the tree and plaza. The tree is listed as illuminated daily from 5 AM to 1 AM.</div></div></div>
-    <div class="timeline"><div class="time">1:00 PM</div><div><div class="event-title">A nice Midtown lunch</div><div class="event-detail">Keep this flexible until we choose the restaurant. Aim for somewhere between Rockefeller Center, Fifth Avenue and Times Square.</div></div></div>
-    <div class="timeline"><div class="time">2:30 PM</div><div><div class="event-title">Times Square photos + last-minute shopping</div><div class="event-detail">Enjoy the lights, take pictures, and keep the rest of the afternoon relaxed.</div></div></div>
-    <div class="timeline"><div class="time">4:45 PM</div><div><div class="event-title">Collect luggage</div><div class="event-detail">Return to the storage partner and retrieve all bags. Leave a buffer for crowds and walking.</div></div></div>
-    <div class="timeline"><div class="time">5:15 PM</div><div><div class="event-title">Arrive at Port Authority</div><div class="event-detail">Find the Greyhound departure information and boarding area. Do not leave this until the last minute.</div></div></div>
-    <div class="timeline"><div class="time">6:45 PM</div><div><div class="event-title">Greyhound departs for Washington, DC</div><div class="event-detail">Port Authority Bus Terminal → Washington Union Station. Scheduled arrival 11:40 PM.</div></div></div>
-  </div>
-  <div class="note small">Port Authority does not provide public luggage storage. Bounce lists a 24-hour partner at 269 W 39th St, a few minutes from the terminal; availability and final details must be checked and booked directly.</div>
-</section>
-
-<section id="routes">
-  <div class="eyebrow">Getting around</div><h2>Subway cheat sheet.</h2>
-  <div class="grid">
-    <div class="card span6"><span class="pill">Saturday · Hotel → Broadway</span><h3 style="margin-top:12px">7 train · Direct</h3>
-      <div class="route"><strong>Walk:</strong> Hotel → Flushing–Main Street station<small>Allow around 8–12 minutes; confirm walking route from the hotel entrance.</small></div>
-      <div class="route"><strong>Board:</strong> 7 train toward Manhattan</div>
-      <div class="route"><strong>Exit:</strong> Times Sq–42 St<small>About 35 minutes on the train, depending on service.</small></div>
-      <div class="route"><strong>Walk:</strong> West to Al Hirschfeld Theatre, 302 W 45th St</div>
-      <a class="btn secondary" href="https://www.google.com/maps/dir/?api=1&origin=Hilton+Garden+Inn+Flushing+LaGuardia&destination=Al+Hirschfeld+Theatre+302+W+45th+St+New+York&travelmode=transit" target="_blank" rel="noopener">Open transit directions ↗</a>
-    </div>
-    <div class="card span6"><span class="pill">Saturday · Broadway → Red Rooster</span><h3 style="margin-top:12px">2 or 3 train · Uptown</h3>
-      <div class="route"><strong>Walk:</strong> Theatre area → Times Sq–42 St station</div>
-      <div class="route"><strong>Board:</strong> Uptown 2 or 3 train</div>
-      <div class="route"><strong>Exit:</strong> 125 St</div>
-      <div class="route"><strong>Walk:</strong> Red Rooster, 310 Lenox Avenue<small>Short walk from the 125 St station.</small></div>
-      <a class="btn secondary" href="https://www.google.com/maps/dir/?api=1&origin=Al+Hirschfeld+Theatre+302+W+45th+St+New+York&destination=Red+Rooster+Harlem+310+Lenox+Ave+New+York&travelmode=transit" target="_blank" rel="noopener">Open transit directions ↗</a>
-    </div>
-    <div class="card span6"><span class="pill">Saturday · Red Rooster → Hotel</span><h3 style="margin-top:12px">2/3 + 7 train</h3>
-      <div class="route"><strong>Board:</strong> Downtown 2 or 3 at 125 St</div>
-      <div class="route"><strong>Transfer:</strong> Times Sq–42 St → 7 train toward Flushing</div>
-      <div class="route"><strong>Exit:</strong> Flushing–Main Street, then walk to hotel</div>
-      <a class="btn secondary" href="https://www.google.com/maps/dir/?api=1&origin=Red+Rooster+Harlem+310+Lenox+Ave+New+York&destination=Hilton+Garden+Inn+Flushing+LaGuardia&travelmode=transit" target="_blank" rel="noopener">Open transit directions ↗</a>
-    </div>
-    <div class="card span6"><span class="pill">Sunday · Hotel → Midtown</span><h3 style="margin-top:12px">7 train · Direct</h3>
-      <div class="route"><strong>Walk:</strong> Hotel → Flushing–Main Street</div>
-      <div class="route"><strong>Board:</strong> 7 toward Manhattan</div>
-      <div class="route"><strong>Exit:</strong> Times Sq–42 St</div>
-      <div class="route"><strong>Continue:</strong> Walk to luggage storage / Bryant Park / Fifth Avenue</div>
-      <a class="btn secondary" href="https://www.google.com/maps/dir/?api=1&origin=Hilton+Garden+Inn+Flushing+LaGuardia&destination=Bryant+Park+New+York&travelmode=transit" target="_blank" rel="noopener">Open transit directions ↗</a>
-    </div>
-  </div>
-  <p class="small muted">These are planned routes, not live train predictions. Recheck MTA service on the day, especially the 2/3 reduced frequency and the 7 weekend stop-skips.</p>
-</section>
-
-<section id="checklist">
-  <div class="eyebrow">Don't leave the glam behind</div><h2>Packing & prep checklist.</h2>
-  <div class="grid">
-    <div class="card span6 checklist">
-      <h3>Travel essentials</h3>
-      <label><input type="checkbox"><span>Photo ID for both travelers</span></label>
-      <label><input type="checkbox"><span>Flight and Greyhound confirmations</span></label>
-      <label><input type="checkbox"><span>Broadway tickets</span></label>
-      <label><input type="checkbox"><span>Hotel confirmation</span></label>
-      <label><input type="checkbox"><span>Red Rooster reservation details</span></label>
-      <label><input type="checkbox"><span>Phone chargers + portable battery</span></label>
-      <label><input type="checkbox"><span>Wallet, cards and some cash</span></label>
-    </div>
-    <div class="card span6 checklist">
-      <h3>Winter city style</h3>
-      <label><input type="checkbox"><span>Warm coat / statement outerwear</span></label>
-      <label><input type="checkbox"><span>Comfortable walking shoes or boots</span></label>
-      <label><input type="checkbox"><span>Scarf, gloves and hat</span></label>
-      <label><input type="checkbox"><span>Broadway / dinner outfit</span></label>
-      <label><input type="checkbox"><span>Daytime layers</span></label>
-      <label><input type="checkbox"><span>Small crossbody bag</span></label>
-      <label><input type="checkbox"><span>Any personal essentials</span></label>
-    </div>
-  </div>
-</section>
-
-<section id="budget">
-  <div class="eyebrow">Keep the receipts cute</div><h2>Spending tracker.</h2>
-  <div class="card">
-    <p class="small muted">Enter estimates or actual spending below. These numbers are not pre-filled because I don't want to invent your costs.</p>
-    <div class="budgetrow"><label for="flight">Flights (both)</label><input id="flight" type="number" min="0" step="0.01" placeholder="$"></div>
-    <div class="budgetrow"><label for="hotel">Hotel</label><input id="hotel" type="number" min="0" step="0.01" placeholder="$"></div>
-    <div class="budgetrow"><label for="broadway">Broadway</label><input id="broadway" type="number" min="0" step="0.01" placeholder="$"></div>
-    <div class="budgetrow"><label for="bus">Greyhound (both)</label><input id="bus" type="number" min="0" step="0.01" placeholder="$"></div>
-    <div class="budgetrow"><label for="food">Food + drinks</label><input id="food" type="number" min="0" step="0.01" placeholder="$"></div>
-    <div class="budgetrow"><label for="shopping">Shopping + extras</label><input id="shopping" type="number" min="0" step="0.01" placeholder="$"></div>
-    <div class="line"></div><div style="display:flex;justify-content:space-between;align-items:center"><strong>Estimated total</strong><strong id="total" class="stat">$0.00</strong></div>
-  </div>
-</section>
-
-<section id="links">
-  <div class="eyebrow">One-tap essentials</div><h2>Quick links.</h2>
-  <div class="grid">
-    <div class="card span4"><h3>MTA service status</h3><p class="small">Check real-time subway alerts before each ride.</p><a class="btn" href="https://new.mta.info/" target="_blank" rel="noopener">MTA website ↗</a></div>
-    <div class="card span4"><h3>Bryant Park Winter Village</h3><p class="small">Holiday shops, skating, food and seasonal details.</p><a class="btn" href="https://bryantpark.org/activities/bank-of-america-winter-village-at-bryant-park" target="_blank" rel="noopener">Winter Village ↗</a></div>
-    <div class="card span4"><h3>Rockefeller Center</h3><p class="small">Christmas tree details and visitor information.</p><a class="btn" href="https://www.rockefellercenter.com/holidays/rockefeller-center-christmas-tree/" target="_blank" rel="noopener">Tree information ↗</a></div>
-    <div class="card span6"><h3>Luggage storage near Port Authority</h3><p class="small">Bounce lists a partner at 269 W 39th St, close to the terminal. Confirm availability and book before drop-off. Port Authority itself has no public luggage storage.</p><a class="btn" href="https://bounce.com/stores/new-york/ad3vlv" target="_blank" rel="noopener">Check Bounce location ↗</a></div>
-    <div class="card span6"><h3>Greyhound departure</h3><p class="small">Sunday, Dec. 20 · 6:45 PM · Port Authority → Washington Union Station · scheduled arrival 11:40 PM.</p><a class="btn secondary" href="https://www.google.com/maps/search/?api=1&query=Port+Authority+Bus+Terminal+New+York" target="_blank" rel="noopener">Port Authority map ↗</a></div>
-  </div>
-</section>
-
-
-
-
-<section id="map">
-  <div class="eyebrow">Plot your takeover</div><h2>The Big Apple map.</h2>
-  <div class="card">
-    <p class="small">This map hub includes your actual subway routes, the stops along each route, nearby transfer stations and links to the complete official MTA system map. Tap a station name to open its location in Google Maps.</p>
-    <div class="maplinks">
-      <a target="_blank" rel="noopener" href="https://www.mta.info/map/36946">Official MTA subway map ↗</a>
-      <a target="_blank" rel="noopener" href="https://new.mta.info/">Live MTA service status ↗</a>
-      <a target="_blank" rel="noopener" href="https://www.mta.info/schedules/subway/7-train">7 train schedule ↗</a>
-      <a target="_blank" rel="noopener" href="https://www.mta.info/schedules/subway/2-train">2 train schedule ↗</a>
-      <a target="_blank" rel="noopener" href="https://www.mta.info/schedules/subway/3-train">3 train schedule ↗</a>
-    </div>
-    <div class="line"></div>
-    <div class="feature-grid">
-      <div class="feature-card full">
-        <span class="pill">Route 1 · Saturday + Sunday</span><h3 style="margin-top:12px">7 train · Flushing–Main Street ⇄ Times Sq–42 St</h3>
-        <p class="small">Use this direct route between your Flushing hotel area and Midtown. Board at Flushing–Main Street toward Manhattan; for the return, board at Times Sq–42 St toward Flushing.</p>
-        <div class="maplinks">
-          <a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Flushing+Main+Street+7+train+station+Queens+NY">Flushing–Main St ↗</a>
-          <a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Mets+Willets+Point+7+train+station+Queens+NY">Mets–Willets Point ↗</a>
-          <a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=111+Street+7+train+station+Queens+NY">111 St ↗</a>
-          <a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=103+Street+Corona+Plaza+7+train+station+Queens+NY">103 St–Corona Plaza ↗</a>
-          <a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Junction+Boulevard+7+train+station+Queens+NY">Junction Blvd ↗</a>
-          <a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=90+Street+Elmhurst+Avenue+7+train+station+Queens+NY">90 St–Elmhurst Av ↗</a>
-          <a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=82+Street+Jackson+Heights+7+train+station+Queens+NY">82 St–Jackson Hts ↗</a>
-          <a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=74+Street+Broadway+7+train+station+Queens+NY">74 St–Broadway ↗</a>
-          <a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=69+Street+7+train+station+Queens+NY">69 St ↗</a>
-          <a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=61+Street+Woodside+7+train+station+Queens+NY">61 St–Woodside ↗</a>
-          <a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=52+Street+7+train+station+Queens+NY">52 St ↗</a>
-          <a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=46+Street+Bliss+Street+7+train+station+Queens+NY">46 St–Bliss St ↗</a>
-          <a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=40+Street+Lowery+Street+7+train+station+Queens+NY">40 St–Lowery St ↗</a>
-          <a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=33+Street+Rawson+Street+7+train+station+Queens+NY">33 St–Rawson St ↗</a>
-          <a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Queensboro+Plaza+7+train+station+Queens+NY">Queensboro Plaza ↗</a>
-          <a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Court+Square+7+train+station+Queens+NY">Court Sq ↗</a>
-          <a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Hunters+Point+Avenue+7+train+station+Queens+NY">Hunters Point Av ↗</a>
-          <a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Vernon+Boulevard+Jackson+Avenue+7+train+station+Queens+NY">Vernon Blvd–Jackson Av ↗</a>
-          <a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Grand+Central+42+Street+7+train+station+New+York+NY">Grand Central–42 St ↗</a>
-          <a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=5+Av+42+Street+7+train+station+New+York+NY">5 Av ↗</a>
-          <a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Times+Square+42+Street+7+train+station+New+York+NY">Times Sq–42 St ↗</a>
-          <a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=34+Street+Hudson+Yards+7+train+station+New+York+NY">34 St–Hudson Yards ↗</a>
-        </div>
-        <p class="small muted">The complete 7 train route is shown for orientation. For your Dec. 19–20 weekend, planned MTA work has Manhattan-bound 7 trains skipping 111 St, 103 St, 90 St and 82 St. That does not affect your direct ride from Flushing–Main Street to Times Sq–42 St. The planned Flushing-bound 7 skip of 52 St and 69 St also does not affect your ride back to Flushing–Main Street. Check live alerts before boarding.</p>
-      </div>
-      <div class="feature-card">
-        <span class="pill">Route 2 · Saturday dinner</span><h3 style="margin-top:12px">2 or 3 train · Times Sq–42 St → 125 St</h3>
-        <p class="small">From the Broadway area, take an uptown 2 or 3 train to 125 St. Red Rooster is at 310 Lenox Avenue, close to the station.</p>
-        <div class="maplinks">
-          <a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Times+Square+42+Street+2+3+train+station+New+York+NY">Times Sq–42 St ↗</a>
-          <a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=125+Street+2+3+train+station+Lenox+Avenue+New+York+NY">125 St · 2/3 ↗</a>
-          <a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Red+Rooster+Harlem+310+Lenox+Avenue+New+York">Red Rooster ↗</a>
-        </div>
-      </div>
-      <div class="feature-card">
-        <span class="pill">Route 3 · Saturday return</span><h3 style="margin-top:12px">2 or 3 train + 7 train</h3>
-        <p class="small">From 125 St, take a downtown 2 or 3 to Times Sq–42 St. Transfer to the 7 toward Flushing and exit at Flushing–Main Street.</p>
-        <div class="maplinks">
-          <a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=125+Street+2+3+train+station+New+York+NY">125 St · 2/3 ↗</a>
-          <a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Times+Square+42+Street+subway+station+New+York+NY">Times Sq transfer ↗</a>
-          <a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Flushing+Main+Street+7+train+station+Queens+NY">Flushing–Main St ↗</a>
-        </div>
-      </div>
-      <div class="feature-card full">
-        <span class="pill">Midtown connections · Sunday</span><h3 style="margin-top:12px">Useful stations near your holiday stops</h3>
-        <p class="small">Sunday is planned as a walkable Midtown loop. These nearby stations are useful if weather, crowds or tired feet make a subway hop easier.</p>
-        <div class="maplinks">
-          <a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=42+Street+Port+Authority+Bus+Terminal+A+C+E+subway+station">42 St–Port Authority · A/C/E ↗</a>
-          <a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Times+Square+42+Street+subway+station">Times Sq–42 St · 1/2/3/7/N/Q/R/W/S ↗</a>
-          <a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=5+Av+42+Street+subway+station">5 Av–42 St · 7 ↗</a>
-          <a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Grand+Central+42+Street+subway+station">Grand Central–42 St · 4/5/6/7/S ↗</a>
-          <a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=47+50+Streets+Rockefeller+Center+subway+station">47–50 Sts–Rockefeller Center · B/D/F/M ↗</a>
-        </div>
-      </div>
-    </div>
-    <div class="line"></div>
-    <div class="maplinks">
-      <a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Hilton+Garden+Inn+Flushing+LaGuardia+33-75+Prince+Street">Hotel · Flushing ↗</a>
-      <a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Al+Hirschfeld+Theatre+302+West+45th+Street+New+York">Al Hirschfeld Theatre ↗</a>
-      <a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Red+Rooster+Harlem+310+Lenox+Avenue">Red Rooster ↗</a>
-      <a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Bryant+Park+New+York">Bryant Park ↗</a>
-      <a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Rockefeller+Center+New+York">Rockefeller Center ↗</a>
-      <a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Times+Square+New+York">Times Square ↗</a>
-      <a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Port+Authority+Bus+Terminal+New+York">Port Authority ↗</a>
-    </div>
-    <p class="small muted">Station names and line connections are based on the MTA official subway map. Current planned weekend work for Dec. 19–20: Manhattan-bound 7 trains skip 111 St, 103 St, 90 St and 82 St; Flushing-bound 7 trains skip 52 St and 69 St. Your hotel-to-Midtown and Midtown-to-hotel rides remain direct, but allow extra time and confirm alerts before boarding. Uptown 2/3 trains run local from Times Sq–42 St to 96 St and 2/3 service is reduced to about every 12 minutes during the weekend work. Your 125 St stop is still on the route. <a target="_blank" rel="noopener" href="https://www.mta.info/planned-service-changes">Check official MTA planned service changes ↗</a></p>
-  </div>
-</section>
-
-<section id="wallet">
-  <div class="eyebrow">Everything in one place</div><h2>Travel confirmation wallet.</h2>
-  <div class="feature-grid">
-    <div class="feature-card"><span class="pill">Flight · Friday</span><h3>Delta 5763</h3><p>DCA → LGA · 5:15 PM–6:43 PM · Nonstop · 2 travelers</p><p class="small muted">Keep the Delta confirmation email and boarding passes available in your airline app.</p></div>
-    <div class="feature-card"><span class="pill">Hotel</span><h3>Hilton Garden Inn Flushing</h3><p>33-75 Prince Street, Flushing, NY</p><a href="https://www.hilton.com/en/hotels/lgafsgi-hilton-garden-inn-flushing-laguardia/" target="_blank" rel="noopener">Hotel website ↗</a></div>
-    <div class="feature-card"><span class="pill">Broadway · Saturday 11 AM</span><h3>Now You See Me Live</h3><p>Al Hirschfeld Theatre · 2 mezzanine tickets</p><p class="small muted">Open the ticket confirmation email or ticketing app at entry.</p></div>
-    <div class="feature-card"><span class="pill">Dinner · Saturday 6 PM</span><h3>Red Rooster Harlem</h3><p>Table for 2 · 310 Lenox Avenue</p><p class="small">Reservation confirmation: <strong>2110682798</strong></p></div>
-    <div class="feature-card full"><span class="pill">Return · Sunday</span><h3>Greyhound to Washington, DC</h3><p>Port Authority Bus Terminal → Washington Union Station<br>6:45 PM departure · scheduled arrival 11:40 PM</p><p class="small muted">Keep the Greyhound ticket accessible and arrive at the terminal around 5:15 PM.</p></div>
-  </div>
-</section>
-
-<section id="dining">
-  <div class="eyebrow">A little taste of the city</div><h2>Dining & dessert radar.</h2>
-  <div class="feature-grid">
-    <div class="feature-card"><h3>Near Broadway / Times Square</h3><p class="small">Find lunch, coffee or a pre-show bite close to the theatre.</p><a class="btn" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=restaurants+near+Al+Hirschfeld+Theatre+New+York">Explore nearby restaurants ↗</a></div>
-    <div class="feature-card"><h3>Harlem · Dinner night</h3><p class="small">Red Rooster is your confirmed dinner. Browse nearby dessert or after-dinner options if you want to extend the evening.</p><a class="btn" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=dessert+near+Red+Rooster+Harlem">Find dessert nearby ↗</a></div>
-    <div class="feature-card"><h3>Sunday · Midtown lunch</h3><p class="small">Search around Bryant Park, Fifth Avenue and Rockefeller Center. Choose a place that fits your timing and appetite.</p><a class="btn" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=restaurants+near+Rockefeller+Center+New+York">Browse Midtown lunch ↗</a></div>
-    <div class="feature-card"><h3>Something sweet</h3><p class="small">Hot chocolate, bakeries and holiday treats around Midtown.</p><a class="btn" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=hot+chocolate+bakery+near+Bryant+Park+New+York">Find a sweet stop ↗</a></div>
-  </div>
-</section>
-
-<section id="outfits">
-  <div class="eyebrow">Looks on lock</div><h2>Outfit planner.</h2>
-  <div class="feature-grid">
-    <div class="feature-card"><h3>Friday · Airport arrival</h3><div class="field"><label for="lookFri">Look idea</label><textarea id="lookFri" placeholder="Travel chic, layers, comfortable shoes..."></textarea></div><div class="field"><label for="lookFriItems">Accessories / notes</label><input id="lookFriItems" type="text" placeholder="Coat, bag, jewelry..."></div></div>
-    <div class="feature-card"><h3>Saturday · Broadway + dinner</h3><div class="field"><label for="lookSat">Look idea</label><textarea id="lookSat" placeholder="The main-character look..."></textarea></div><div class="field"><label for="lookSatItems">Accessories / notes</label><input id="lookSatItems" type="text" placeholder="Shoes, coat, glam..."></div></div>
-    <div class="feature-card"><h3>Sunday · City stroll</h3><div class="field"><label for="lookSun">Look idea</label><textarea id="lookSun" placeholder="Warm, stylish, walking-friendly..."></textarea></div><div class="field"><label for="lookSunItems">Accessories / notes</label><input id="lookSunItems" type="text" placeholder="Boots, scarf, gloves..."></div></div>
-    <div class="feature-card"><h3>Style moodboard</h3><p class="small">Use the photo gallery below to add outfit inspiration images from your device. Keep the silver, black, white and crimson palette in rotation.</p></div>
-  </div>
-</section>
-
-<section id="gallery">
-  <div class="eyebrow">Receipts from the good life</div><h2>Photo gallery & moodboard.</h2>
-  <div class="card">
-    <p class="small">Add outfit inspiration before the trip, then your own photos afterward. Images are stored locally in this browser on this device; they do not automatically sync to another phone.</p>
-    <div class="field"><label for="photoFiles">Choose photos</label><input id="photoFiles" type="file" accept="image/*" multiple></div>
-    <div class="field"><label for="photoCaption">Caption for next upload</label><input id="photoCaption" type="text" placeholder="e.g. Broadway glam / Rockefeller magic"></div>
-    <div class="actionrow"><button class="btn" id="addPhotos">Add to gallery</button><button class="btn secondary" id="clearPhotos">Clear this device's gallery</button></div>
-    <div id="galleryGrid" class="gallery"></div>
-  </div>
-</section>
-
-<section id="passport">
-  <div class="eyebrow">Officially outside</div><h2>The Big Apple Behavior passport.</h2>
-  <div class="card">
-    <div style="display:flex;justify-content:space-between;gap:12px;align-items:center;flex-wrap:wrap">
-      <div><h3 style="margin:0">Collect your NYC stamps</h3><p class="small muted" style="margin:4px 0">Tap a stamp when you've completed the moment.</p></div>
-      <div class="stat" id="stampCount">0 / 8</div>
-    </div>
-    <div class="progress"><span id="stampProgress"></span></div>
-    <div class="stamp-grid" id="stampGrid">
-      <button class="stamp" data-stamp="Touchdown"><span class="seal">✈</span><strong>Touchdown</strong><small>Arrive in NYC</small></button>
-      <button class="stamp" data-stamp="Broadway"><span class="seal">★</span><strong>Broadway</strong><small>Take your seats</small></button>
-      <button class="stamp" data-stamp="Red Rooster"><span class="seal">♨</span><strong>Red Rooster</strong><small>Dinner in Harlem</small></button>
-      <button class="stamp" data-stamp="Winter Village"><span class="seal">❄</span><strong>Winter Village</strong><small>Holiday market stroll</small></button>
-      <button class="stamp" data-stamp="Fifth Avenue"><span class="seal">✧</span><strong>Fifth Avenue</strong><small>Window shopping</small></button>
-      <button class="stamp" data-stamp="Rockefeller"><span class="seal">♜</span><strong>Rockefeller</strong><small>Tree photo secured</small></button>
-      <button class="stamp" data-stamp="Times Square"><span class="seal">NYC</span><strong>Times Square</strong><small>Bright lights, big memories</small></button>
-      <button class="stamp" data-stamp="Home Safe"><span class="seal">♥</span><strong>Home Safe</strong><small>Trip complete</small></button>
-    </div>
-    <div class="actionrow"><button class="btn secondary" id="resetStamps">Reset passport</button></div>
-  </div>
-</section>
-
-<section id="surprise">
-  <div class="eyebrow">A little mystery</div><h2>Unlock a surprise stop.</h2>
-  <div class="card">
-    <p class="small">When you're ready, reveal a bonus idea for a little extra NYC magic. It is a playful suggestion, not a booked reservation.</p>
-    <button class="btn" id="revealSurprise">Reveal the surprise</button>
-    <div id="surpriseResult" class="note" style="display:none;margin-top:14px"></div>
-  </div>
-</section>
-
-<section id="contacts">
-  <div class="eyebrow">Just in case</div><h2>Useful contacts & trip notes.</h2>
-  <div class="feature-grid">
-    <div class="feature-card"><h3>Emergency</h3><p class="stat">911</p><p class="small muted">For immediate emergencies in the United States.</p></div>
-    <div class="feature-card"><h3>Hotel information</h3><p>Hilton Garden Inn Flushing LaGuardia<br>33-75 Prince Street, Flushing, NY</p><a href="https://www.hilton.com/en/hotels/lgafsgi-hilton-garden-inn-flushing-laguardia/" target="_blank" rel="noopener">Hotel contact page ↗</a></div>
-    <div class="feature-card full"><h3>Shared trip notes</h3><div class="field"><label for="tripNotes">Add reminders, confirmation details or things to remember</label><textarea id="tripNotes" placeholder="Add notes here..."></textarea></div><p class="small muted">Notes save in this browser on this device.</p></div>
-  </div>
-</section>
-
-<section>
-  <div class="eyebrow">Make it yours</div><h2>Preview mode.</h2>
-  <div class="card">
-    <p>Nothing here is connected to a live booking or published website. This is a standalone draft you can preview and adjust first.</p>
-    <div class="editbar">
-      <button class="btn" onclick="toggleEdit()">Turn itinerary editing on/off</button>
-      <button class="btn secondary" onclick="window.print()">Print / Save PDF</button>
-      <button class="btn secondary" onclick="window.location.reload()">Reset preview</button>
-    </div>
-    <p class="small muted">When editing is on, click the itinerary text you want to change and type directly into it. Budget fields and checklist are interactive. Your changes remain only in this open preview; refreshing resets the draft.</p>
-  </div>
-</section>
-</main>
-<footer>
-  SLEIGH ALL DAY · BIG APPLE BEHAVIOR · NYC · DECEMBER 18–20, 2026<br>
-  A draft itinerary — verify travel times, service alerts, opening hours and reservations before departure.
-</footer>
+<nav><div class="wrap navinner"><a href="index.html">Home</a><a href="weekend.html">Weekend</a><a href="city.html">City map</a><a href="travel.html">Travel file</a><a href="budget.html">Budget</a><a href="style.html">Style + packing</a><a href="photos.html">Photo diary</a><a href="passport.html">Passport</a><a href="extras.html">Extras</a></div></nav>
+<main class="wrap"><section id="overview"><div class="eyebrow">Your weekend, your way</div><h2>Choose your next stop.</h2><p class="muted">A little preview of everything inside. Open a feature when you need it — no more scrolling through one extra-long page.</p><div class="dashboard-grid"><a class="dash-card" href="weekend.html"><div><div class="dash-icon">✦</div><h3>The Weekend Edit</h3><p>Your Friday arrival, Broadway Saturday and Sunday holiday finale — all in one clean itinerary.</p></div><div class="dash-open">Open feature ↗</div></a><a class="dash-card" href="city.html"><div><div class="dash-icon">⌖</div><h3>The City Guide</h3><p>Interactive map, subway stations, route links and the stops that matter.</p></div><div class="dash-open">Open feature ↗</div></a><a class="dash-card" href="travel.html"><div><div class="dash-icon">✈</div><h3>The Travel File</h3><p>Flight, hotel, Broadway, dinner and Greyhound details in one confirmation wallet.</p></div><div class="dash-open">Open feature ↗</div></a><a class="dash-card" href="budget.html"><div><div class="dash-icon">＄</div><h3>The Money Room</h3><p>Track trip costs, spending categories and your running total.</p></div><div class="dash-open">Open feature ↗</div></a><a class="dash-card" href="style.html"><div><div class="dash-icon">♢</div><h3>The Style Suite</h3><p>Plan each look and keep the packing checklist together.</p></div><div class="dash-open">Open feature ↗</div></a><a class="dash-card" href="photos.html"><div><div class="dash-icon">▧</div><h3>The Photo Diary</h3><p>A personal gallery for outfit inspiration and NYC memories.</p></div><div class="dash-open">Open feature ↗</div></a><a class="dash-card" href="passport.html"><div><div class="dash-icon">✧</div><h3>The NYC Passport</h3><p>Collect digital stamps and unlock little weekend missions.</p></div><div class="dash-open">Open feature ↗</div></a><a class="dash-card" href="extras.html"><div><div class="dash-icon">♡</div><h3>Dining & Extras</h3><p>Dining and dessert radar, useful contacts, notes and quick links.</p></div><div class="dash-open">Open feature ↗</div></a></div></section></main>
+<footer>SLEIGH ALL DAY · BIG APPLE BEHAVIOR · NYC · DECEMBER 18–20, 2026<br>A personal trip guide · Verify service alerts and travel details before departure.</footer>
 <script>
 let editing=false;
 function toggleEdit(){
@@ -486,8 +137,9 @@ function saveStamps(list){localStorage.setItem('sleighStamps',JSON.stringify(lis
 function renderStamps(){
   const unlocked=getStamps();
   stampButtons.forEach(btn=>{const on=unlocked.includes(btn.dataset.stamp);btn.classList.toggle('unlocked',on);btn.setAttribute('aria-pressed',String(on));});
-  document.getElementById('stampCount').textContent=unlocked.length+' / '+stampButtons.length;
-  document.getElementById('stampProgress').style.width=(unlocked.length/stampButtons.length*100)+'%';
+  const count=document.getElementById('stampCount'),progress=document.getElementById('stampProgress');
+  if(count) count.textContent=unlocked.length+' / '+stampButtons.length;
+  if(progress) progress.style.width=(stampButtons.length?unlocked.length/stampButtons.length*100:0)+'%';
 }
 stampButtons.forEach(btn=>btn.addEventListener('click',()=>{
   const list=getStamps(),name=btn.dataset.stamp;
@@ -569,6 +221,4 @@ document.querySelectorAll('.checklist input[type="checkbox"]').forEach((el,i)=>{
   el.addEventListener('change',()=>localStorage.setItem(key,el.checked?'1':'0'));
 });
 (function(){const layer=document.createElement('div');layer.className='snowfall';layer.setAttribute('aria-hidden','true');document.body.appendChild(layer);const glyphs=['❄','✧','❅','·'];for(let i=0;i<42;i++){const f=document.createElement('span');f.className='snowflake';f.textContent=glyphs[i%glyphs.length];f.style.left=Math.random()*100+'%';f.style.fontSize=8+Math.random()*15+'px';f.style.animationDuration=10+Math.random()*17+'s';f.style.animationDelay=-Math.random()*24+'s';f.style.setProperty('--drift',(Math.random()-.5)*170+'px');layer.appendChild(f);}const t=document.getElementById('moodToggle');t?.addEventListener('click',()=>{document.body.classList.toggle('midnight');const on=document.body.classList.contains('midnight');t.innerHTML=on?'CRIMSON AFTER DARK <span>✦</span>':'MIDNIGHT MODE <span>✦</span>';layer.querySelectorAll('.snowflake').forEach(f=>f.style.animationDuration=(on?6:12)+Math.random()*12+'s');});})();
-</script>
-</body>
-</html>
+</script></body></html>
